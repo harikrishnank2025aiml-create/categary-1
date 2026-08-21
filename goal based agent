@@ -1,0 +1,11 @@
+def goal_based_agent(location, goal):
+    if location == goal:
+        return 
+
+    if location < goal:
+        retur
+    else:
+        return "Move Left"
+print(goal_based_agent(2, 5))  
+print(goal_based_agent(5, 5))  
+print(goal_based_agent(7, 5)) 
