@@ -1,0 +1,22 @@
+class ModelBasedAgent:
+    def __init__(self):
+        self.state = "Unknown"
+
+    def perceive(self, percept):
+        self.state = percept
+
+        if self.state == "dirty":
+            return "Clean"
+        elif self.state == "clean":
+            return "Move"
+        elif self.state == "obstacle":
+            return "Turn"
+        else:
+            return "Wait"
+
+
+agent = ModelBasedAgent()
+
+print(agent.perceive("dirty"))
+print(agent.perceive("clean"))
+print(agent.perceive("obstacle"))
