@@ -1,0 +1,25 @@
+class UtilityBasedAgent:
+    def __init__(self):
+        self.utilities = {
+            "Move Left": 5,
+            "Move Right": 8,
+            "Move Forward": 10,
+            "Move Backward": 3
+        }
+
+    def choose_action(self):
+        # Select action with maximum utility
+        best_action = max(self.utilities, key=self.utilities.get)
+        return best_action, self.utilities[best_action]
+
+
+agent = UtilityBasedAgent()
+
+action, utility = agent.choose_action()
+
+print("Available Actions:")
+for action_name, value in agent.utilities.items():
+    print(action_name, "-> Utility:", value)
+
+print("\nSelected Action:", action)
+print("Maximum Utility:", utility)
