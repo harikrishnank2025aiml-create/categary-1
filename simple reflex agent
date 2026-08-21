@@ -1,0 +1,14 @@
+def simple_reflex_agent(percept):
+
+    if percept == "dirty":
+        return "Clean"
+    elif percept == "clean":
+        return "Move"
+    elif percept == "obstacle":
+        return "Turn"
+    else:
+        return "No action"
+
+print(simple_reflex_agent("dirty"))      
+print(simple_reflex_agent("clean"))      
+print(simple_reflex_agent("obstacle")) 
